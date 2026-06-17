@@ -110,6 +110,16 @@ WHERE ep.key = 'page_title'
 
 ---
 
+## Live Dashboard
+
+A Looker Studio dashboard connects directly to four of these queries (revenue trend, purchase funnel, cohort retention, top products) for a visual view of the same analysis. No CSV export step -- the dashboard pulls live from BigQuery.
+
+**[View the live dashboard →](https://datastudio.google.com/reporting/8e0c447b-a387-4d7f-9027-f70dfd85e292)**
+
+![GA4 E-Commerce Dashboard](dashboard_screenshot.png)
+
+---
+
 ## Key Findings
 
 **Returning users are dramatically more valuable** -- returning users convert at roughly 7x the revenue-per-user rate of new users (6.8 vs 1.07), with a 94.5% engagement rate vs 77.8% for new users. Retention campaigns likely have stronger ROI than pure acquisition spend.
